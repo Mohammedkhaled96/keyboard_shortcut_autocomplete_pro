@@ -338,7 +338,10 @@ check("two-word shortcut in a control without caret text",
 # ---------------------------------------------------------------- clipboard (WinError 1168)
 f = FakeEdit("hello gml")
 reset(f)
-api.state["get_error"] = OSError(0, "Element not found", None, 1168)
+empty_clipboard_error = OSError(0, "Element not found")
+# Windows sets winerror itself; set it here too so the test also runs on Linux (CI).
+empty_clipboard_error.winerror = 1168
+api.state["get_error"] = empty_clipboard_error
 plugin.script_expandShortcut(None)
 check("empty clipboard (WinError 1168) no longer blocks expansion",
       f.text == "hello mohammed@example.com" and "Failed to expand shortcut" not in ui.messages,
