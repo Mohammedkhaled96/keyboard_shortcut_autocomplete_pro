@@ -100,177 +100,312 @@
   </style>
 </head>
 <body>
-  <div class="container">
-    <div class="hero">
-      <h1>Keyboard Shortcut Autocomplete Professional for NVDA</h1>
-      <p><strong>Version:</strong> 1.1.3</p>
-      <p><strong>Author:</strong> Mohammed Khaled Mahmoud &lt;<span class="email">mohammed.khaled.mahmoud1996@gmail.com</span>&gt;</p>
-      <p><strong>License:</strong> GNU GPL v2</p>
-    </div>
-
-    <h2>Description</h2>
-    <p>Keyboard Shortcut Autocomplete Professional is a powerful text expansion addon for NVDA that significantly enhances your typing productivity. Define custom abbreviations and expand them instantly into full text, saving time and reducing typing errors.</p>
-
-    <h2>Key Features</h2>
-    <ul>
-      <li><strong>Smart Text Expansion</strong>: Convert abbreviations into full text with a simple keystroke</li>
-      <li><strong>Professional Manager Interface</strong>: Intuitive dialog with search, import/export capabilities</li>
-      <li><strong>Multi-language Support</strong>: Works seamlessly with English, Arabic, and other languages</li>
-      <li><strong>Live Expansion Hints</strong>: Get real-time suggestions while typing</li>
-      <li><strong>Undo Functionality</strong>: Easily revert expansions if needed</li>
-      <li><strong>Thread-Safe Operation</strong>: Reliable performance even under heavy use</li>
-      <li><strong>Customizable Shortcuts</strong>: Create unlimited text shortcuts tailored to your needs</li>
-    </ul>
-
-    <h2>Installation</h2>
-    <ol>
-      <li>Download the latest <code>.nvda-addon</code> file</li>
-      <li>Open the file with NVDA running</li>
-      <li>Follow the installation prompts</li>
-      <li>Restart NVDA to activate the addon</li>
-    </ol>
-
-    <h2>Quick Start Guide</h2>
-    <h3>Basic Usage</h3>
-    <ul>
-      <li><strong>Expand a shortcut</strong>: Type your abbreviation, select abbreviation and press <code>NVDA+E</code></li>
-      <li><strong>Open manager</strong>: Press <code>NVDA+Shift+K</code></li>
-      <li><strong>Toggle addon</strong>: Press <code>NVDA+Alt+Shift+K</code></li>
-    </ul>
-
-    <h3>Example Shortcuts</h3>
-    <ul>
-      <li><code>ty</code> → "thank you"</li>
-      <li><code>brb</code> → "be right back"</li>
-      <li><code>asap</code> → "as soon as possible"</li>
-      <li><code>ISA</code> → "In Shaa Allah"</li>
-      <li><code>moh@</code> → "mohammed.khaled.mahmoud1996@gmail.com"</li>
-    </ul>
-
-    <h2>Complete Keyboard Commands</h2>
-    <table>
-      <tr><th>Command</th><th>Key</th><th>Description</th></tr>
-      <tr><td>Expand Shortcut</td><td>NVDA+E</td><td>Expands the abbreviation at cursor position</td></tr>
-      <tr><td>Open Manager</td><td>NVDA+Shift+K</td><td>Opens the shortcuts management dialog</td></tr>
-      <tr><td>Toggle Addon</td><td>NVDA+Alt+Shift+K</td><td>Enables or disables the addon</td></tr>
-      <tr><td>Undo Expansion</td><td>NVDA+Shift+E</td><td>Reverts the last text expansion</td></tr>
-      <tr><td>Show Shortcut Info</td><td>NVDA+Shift+S</td><td>Checks if word at cursor is a shortcut</td></tr>
-      <tr><td>List All Shortcuts</td><td>NVDA+Shift+L</td><td>Displays a quick list of all shortcuts</td></tr>
-    </table>
-
-    <h2>Manager Dialog Shortcuts</h2>
-    <table>
-      <tr><th>Command</th><th>Key</th><th>Description</th></tr>
-      <tr><td>Add New</td><td>Ctrl+A</td><td>Add a new shortcut</td></tr>
-      <tr><td>Edit</td><td>F2 or Enter</td><td>Edit selected shortcut</td></tr>
-      <tr><td>Delete</td><td>Delete</td><td>Remove selected shortcut</td></tr>
-      <tr><td>Search</td><td>Alt+S</td><td>Focus search field</td></tr>
-    </table>
-
-    <h2>Advanced Features</h2>
-    <h3>Import/Export</h3>
-    <p>Backup and share your shortcuts:</p>
-    <ol>
-      <li>Open the manager (<code>NVDA+Shift+K</code>)</li>
-      <li>Click "Export" to save shortcuts to a JSON file</li>
-      <li>Click "Import" to load shortcuts from a file</li>
-    </ol>
-
-    <h3>Special Characters</h3>
-    <ul>
-      <li><code>\n</code> for new lines</li>
-      <li><code>\t</code> for tabs</li>
-    </ul>
-
-    <h3>Creating Effective Shortcuts</h3>
-    <p><strong>Best Practices:</strong></p>
-    <ul>
-      <li>Keep shortcuts short and memorable</li>
-      <li>Avoid common words to prevent accidental expansion</li>
-      <li>Use consistent patterns (e.g., all email shortcuts end with @)</li>
-      <li>Group related shortcuts with prefixes</li>
-    </ul>
-    <p><strong>Examples:</strong></p>
-    <ul>
-      <li>Email signatures: <code>sig1</code>, <code>sig2</code>, <code>sigwork</code></li>
-      <li>Addresses: <code>addr1</code>, <code>addr2</code></li>
-      <li>Phone numbers: <code>ph1</code>, <code>ph2</code></li>
-      <li>Templates: <code>tpl1</code>, <code>tpl2</code></li>
-    </ul>
-
-    <h2>Troubleshooting</h2>
-    <h3>Shortcut not expanding?</h3>
-    <ul>
-      <li>Ensure the addon is enabled (<code>NVDA+Alt+Shift+K</code>)</li>
-      <li>Check if you're in an editable text field</li>
-      <li>Verify the shortcut exists in the manager</li>
-    </ul>
-
-    <h3>Manager dialog not opening?</h3>
-    <ul>
-      <li>Ensure no other NVDA dialog is open</li>
-      <li>Try restarting NVDA</li>
-      <li>Check NVDA's log for errors</li>
-    </ul>
-
-    <h3>Expansion in wrong place?</h3>
-    <ul>
-      <li>Make sure cursor is right after the shortcut</li>
-      <li>Don't have spaces or punctuation between shortcut and cursor</li>
-    </ul>
-
-    <h2>Supported Applications</h2>
-    <ul>
-      <li>Microsoft Office (Word, Outlook, Excel)</li>
-      <li>Web browsers (Chrome, Firefox, Edge)</li>
-      <li>Text editors (Notepad++, VS Code)</li>
-      <li>Email clients</li>
-      <li>Social media applications</li>
-      <li>Chat applications</li>
-    </ul>
-
-    <h2>Privacy & Data</h2>
-    <ul>
-      <li>All shortcuts are stored locally on your computer</li>
-      <li>No data is sent to external servers</li>
-      <li>Configuration file location: <code>%APPDATA%\nvda\keyboardShortcutsPro.json</code></li>
-    </ul>
-
-    <h2>Contributing</h2>
-    <p>Found a bug or have a suggestion? Please visit:<br/>
-    <a href="https://github.com/Mohammedkhaled96/keyboard_shortcut_autocomplete_pro" target="_blank">github.com/Mohammedkhaled96/keyboard_shortcut_autocomplete_pro</a></p>
-
-    <h2>Changelog</h2>
-    <h3>Version 1.1.1 (2025)</h3>
-    <ul>
-      <li>Complete rewrite with professional interface</li>
-      <li>Added search functionality in manager</li>
-      <li>Import/Export capabilities</li>
-      <li>Live expansion hints</li>
-      <li>Undo functionality</li>
-      <li>Thread-safe operations</li>
-      <li>Enhanced error handling</li>
-      <li>Improved text expansion reliability</li>
-    </ul>
-
-    <h3>Version 1.0.0 (2024)</h3>
-    <ul>
-      <li>Initial release</li>
-      <li>Basic text expansion</li>
-      <li>Simple shortcuts manager</li>
-    </ul>
-
-    <h2>Acknowledgments</h2>
-    <p>Special thanks to the NVDA community for their continuous support and feedback.</p>
-
-    <h2>License</h2>
-    <p>This addon is licensed under GNU General Public License v2.<br/>
-    For full license text, visit: <a href="https://www.gnu.org/licenses/gpl-2.0.html" target="_blank">https://www.gnu.org/licenses/gpl-2.0.html</a></p>
-
-    <div class="footer">
-      <p>For support, feature requests, or bug reports, please contact:<br/>
-      <span class="email">mohammed.khaled.mahmoud1996@gmail.com</span></p>
-    </div>
-  </div>
+<div class="container">
+<div class="hero">
+<h1>Keyboard Shortcut Autocomplete Professional for NVDA</h1>
+<p><strong>Version:</strong> 1.1.4<br>
+<strong>Author:</strong> Mohammed Khaled Mahmoud <a href="mailto:mohammed.khaled.mahmoud1996@gmail.com">mohammed.khaled.mahmoud1996@gmail.com</a><br>
+<strong>License:</strong> GNU GPL v2</p>
+</div>
+<h2>Description</h2>
+<p>Keyboard Shortcut Autocomplete Professional is a text expansion add-on for NVDA. Type a short abbreviation, press <code>NVDA+E</code>, and the add-on replaces it with the full text you saved for it. It saves typing time and avoids typing errors.</p>
+<h2>Key Features</h2>
+<ul>
+<li><strong>Text expansion</strong>: Replace a shortcut with its full text with one key press</li>
+<li><strong>Shortcuts with spaces</strong>: Shortcuts can be more than one word, such as "السلام عليكم"</li>
+<li><strong>Manager dialog</strong>: Add, edit, delete, search, import and export shortcuts</li>
+<li><strong>Multi-language support</strong>: Works with English, Arabic, Turkish and other languages</li>
+<li><strong>Live hints</strong>: In standard Windows edit boxes, NVDA tells you when you have typed a shortcut</li>
+<li><strong>Undo</strong>: Put the shortcut back if you expanded it by mistake</li>
+<li><strong>Thread-safe</strong>: Shortcuts are saved safely even when several commands run at once</li>
+<li><strong>Your clipboard is kept</strong>: The text you copied is put back after each expansion</li>
+</ul>
+<h2>Requirements</h2>
+<ul>
+<li>NVDA 2019.3 or later</li>
+<li>Compatible with NVDA 2026.1, which changed how add-ons work, and later versions up to NVDA 2026.3.3</li>
+</ul>
+<h2>Installation</h2>
+<ol>
+<li>Download the latest <code>.nvda-addon</code> file from the <a href="https://github.com/Mohammedkhaled96/keyboard_shortcut_autocomplete_pro/releases/latest" target="_blank">Releases page</a></li>
+<li>Press Enter on the file while NVDA is running. In NVDA 2023.2 and later you can also open the NVDA menu, choose Tools &gt; Add-on Store, and choose "Install from external source"</li>
+<li>Choose Yes to install, then choose to restart NVDA</li>
+<li>If version 1.1.1 of this add-on is still installed, NVDA asks a few seconds after it starts whether to remove that older copy. Choose "Remove older copy", then restart NVDA again. Your shortcuts are kept</li>
+</ol>
+<h2>Quick Start Guide</h2>
+<h3>Basic Usage</h3>
+<ol>
+<li><strong>Expand a shortcut</strong>: Type the shortcut, then press <code>NVDA+E</code>. You do not need to select it. The cursor can be right after the shortcut or anywhere inside it</li>
+<li><strong>Undo an expansion</strong>: Press <code>NVDA+Shift+E</code> right after expanding, before you type or move the cursor</li>
+<li><strong>Manage shortcuts</strong>: Press <code>NVDA+Shift+K</code> to add, edit or delete shortcuts</li>
+<li><strong>Turn expansion on or off</strong>: Press <code>NVDA+Alt+Shift+K</code></li>
+</ol>
+<h3>Example Shortcuts</h3>
+<p>The add-on comes with shortcuts you can use, change or delete, including:</p>
+<ul>
+<li><code>ty</code> → "thank you"</li>
+<li><code>brb</code> → "be right back"</li>
+<li><code>asap</code> → "as soon as possible"</li>
+<li><code>ISA</code> → "In Shaa Allah"</li>
+<li><code>moh@</code> → "mohammed.khaled.mahmoud1996@gmail.com"</li>
+<li><code>السلام عليكم</code> → "السلام عليكم ورحمة الله وبركاته"</li>
+<li><code>اللهم صل</code> → "اللهم صل وسلم على نبينا محمد"</li>
+</ul>
+<p>Press <code>NVDA+Shift+L</code> to hear the full list.</p>
+<h2>How Expansion Works</h2>
+<ul>
+<li><strong>What counts as the shortcut</strong>: The add-on takes the text around the cursor up to the nearest space or line break. Punctuation typed right after a shortcut becomes part of it, so <code>brb.</code> does not expand. Expand first, then type the punctuation</li>
+<li><strong>Capital letters matter</strong>: <code>ISA</code> and <code>isa</code> are different shortcuts</li>
+<li><strong>Shortcuts with spaces</strong>: A shortcut such as "السلام عليكم" expands when the cursor is in any of its words. The whole phrase must be typed, and it must not be joined to other text</li>
+<li><strong>What you hear</strong>: After expanding, NVDA reads the full text</li>
+<li><strong>The clipboard</strong>: The add-on pastes the full text through the clipboard. The text that was on the clipboard is put back after the paste, unless you copy something else in the meantime. If the clipboard was empty, or held something other than text such as a picture or copied files, the expanded text stays on the clipboard</li>
+<li><strong>Edit boxes that do not report the text around the cursor</strong>: The add-on then uses the end of the text in the edit box, so the shortcut must be at the very end of the text</li>
+</ul>
+<h2>Complete Keyboard Commands</h2>
+<table>
+<thead>
+<tr>
+<th>Command</th>
+<th>Key</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Expand Shortcut</td>
+<td><code>NVDA+E</code></td>
+<td>Replaces the shortcut at the cursor with its full text</td>
+</tr>
+<tr>
+<td>Undo Expansion</td>
+<td><code>NVDA+Shift+E</code></td>
+<td>Puts back the shortcut of the last expansion, and NVDA says "Restored" followed by the shortcut. Works once, and only while the cursor is right after the expanded text</td>
+</tr>
+<tr>
+<td>Show Shortcut Info</td>
+<td><code>NVDA+Shift+S</code></td>
+<td>Says what the shortcut at the cursor expands to, without changing the text</td>
+</tr>
+<tr>
+<td>List All Shortcuts</td>
+<td><code>NVDA+Shift+L</code></td>
+<td>Opens a list of all shortcuts. Choose one and press Enter to hear it. Nothing is typed</td>
+</tr>
+<tr>
+<td>Open Manager</td>
+<td><code>NVDA+Shift+K</code></td>
+<td>Opens the shortcuts manager</td>
+</tr>
+<tr>
+<td>Turn On or Off</td>
+<td><code>NVDA+Alt+Shift+K</code></td>
+<td>Turns expansion on or off. The setting is kept after NVDA restarts</td>
+</tr>
+</tbody>
+</table>
+<p>To change these keys, open the NVDA menu, choose Preferences &gt; Input gestures, and look under "Keyboard Shortcut Autocomplete Pro".</p>
+<h3>Messages You May Hear</h3>
+<ul>
+<li><strong>"... is not a shortcut"</strong>: The text at the cursor is not in your shortcuts list</li>
+<li><strong>"No word at cursor"</strong>: The cursor is on a space or an empty line</li>
+<li><strong>"Keyboard shortcuts are disabled"</strong>: Expansion is turned off. Press <code>NVDA+Alt+Shift+K</code> to turn it on</li>
+<li><strong>"Nothing to undo"</strong>: No expansion has been made yet, or the last one was already undone</li>
+<li><strong>"The text before the cursor is not the last expansion"</strong>: Undo only works with the cursor right after the expanded text</li>
+<li><strong>"Failed to expand shortcut"</strong>: The edit box did not let the add-on replace the text</li>
+</ul>
+<h2>Manager Dialog</h2>
+<p>Press <code>NVDA+Shift+K</code> to open it. Every change is saved immediately, so there is no OK or Cancel button. Close it with the Close button or Escape.</p>
+<table>
+<thead>
+<tr>
+<th>Command</th>
+<th>Key</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Search</td>
+<td><code>Alt+S</code></td>
+<td>Filters the list as you type</td>
+</tr>
+<tr>
+<td>Add</td>
+<td><code>Alt+A</code>, or <code>Ctrl+A</code> in the list</td>
+<td>Opens the Add Shortcut dialog</td>
+</tr>
+<tr>
+<td>Edit</td>
+<td><code>Alt+E</code>, or <code>F2</code> or <code>Enter</code> in the list</td>
+<td>Edits the selected shortcut</td>
+</tr>
+<tr>
+<td>Delete</td>
+<td><code>Alt+D</code>, or <code>Delete</code> in the list</td>
+<td>Deletes the selected shortcut after you confirm</td>
+</tr>
+<tr>
+<td>Import</td>
+<td><code>Alt+I</code></td>
+<td>Adds shortcuts from a JSON file</td>
+</tr>
+<tr>
+<td>Export</td>
+<td><code>Alt+X</code></td>
+<td>Saves all shortcuts to a JSON file</td>
+</tr>
+<tr>
+<td>Turn On or Off</td>
+<td><code>Alt+B</code></td>
+<td>Same as <code>NVDA+Alt+Shift+K</code></td>
+</tr>
+<tr>
+<td>Close</td>
+<td><code>Escape</code> or <code>Alt+C</code></td>
+<td>Closes the manager</td>
+</tr>
+</tbody>
+</table>
+<p>In the Add and Edit dialogs, <code>Alt+S</code> moves to the Shortcut field and <code>Alt+E</code> moves to the "Expands to" field. If you add a shortcut that already exists, you are asked to use Edit instead. The dialog stays open with what you typed, so you can choose another name.</p>
+<h2>Advanced Features</h2>
+<h3>Import/Export</h3>
+<p>To back up or share your shortcuts:</p>
+<ol>
+<li>Open the manager (<code>NVDA+Shift+K</code>)</li>
+<li>Choose Export (<code>Alt+X</code>) to save your shortcuts to a JSON file</li>
+<li>Choose Import (<code>Alt+I</code>) to load shortcuts from a JSON file. After you confirm, imported shortcuts are added to yours, and a shortcut with the same name is replaced by the imported one</li>
+</ol>
+<h3>Special Characters</h3>
+<p>In the "Expands to" field:</p>
+<ul>
+<li>Type <code>\n</code> for a new line</li>
+<li>Type <code>\t</code> for a tab</li>
+<li>Spaces and line breaks at the start or end of the text are kept</li>
+</ul>
+<h3>Creating Effective Shortcuts</h3>
+<p><strong>Best practices:</strong></p>
+<ul>
+<li>Keep shortcuts short and easy to remember</li>
+<li>Avoid real words, so you do not expand them by mistake</li>
+<li>Use consistent patterns, for example end all email shortcuts with @</li>
+<li>Group related shortcuts with the same beginning</li>
+</ul>
+<p><strong>Examples:</strong></p>
+<ul>
+<li>Email signatures: <code>sig1</code>, <code>sig2</code>, <code>sigwork</code></li>
+<li>Addresses: <code>addr1</code>, <code>addr2</code></li>
+<li>Phone numbers: <code>ph1</code>, <code>ph2</code></li>
+<li>Templates: <code>tpl1</code>, <code>tpl2</code></li>
+</ul>
+<h2>Live Hints</h2>
+<p>In standard Windows edit boxes, such as those in many dialogs and in WordPad, NVDA says "Press NVDA+E to expand to:" followed by the full text when the text at the cursor is a shortcut. Long texts are shortened. Live hints are not available in web browsers or in the new Notepad of Windows 11, but <code>NVDA+E</code> works there. NVDA's own windows, such as the dialogs of this add-on, give no hints.</p>
+<h2>Troubleshooting</h2>
+<h3>Shortcut not expanding?</h3>
+<ul>
+<li>Make sure expansion is on (<code>NVDA+Alt+Shift+K</code>)</li>
+<li>Make sure you are in an editable text field</li>
+<li>Make sure the shortcut is in the manager, with the same capital letters</li>
+<li>Do not type punctuation right after the shortcut</li>
+<li>For a shortcut with spaces, type the whole phrase</li>
+<li>Press <code>NVDA+Shift+S</code> to hear what the add-on finds at the cursor</li>
+</ul>
+<h3>NVDA+E still behaves like an old version?</h3>
+<p>Version 1.1.1 was published under a different add-on name, so it can stay installed next to newer versions and take over their keys. Remove it when NVDA asks after it starts, or open the Add-on Store, go to the installed add-ons, and remove the copy of this add-on whose version is 1.1.1. Then restart NVDA.</p>
+<h3>Undo not working?</h3>
+<ul>
+<li>Press <code>NVDA+Shift+E</code> right after expanding, before you type or move the cursor</li>
+<li>Only the last expansion can be undone, and only once</li>
+</ul>
+<h3>Manager dialog not opening?</h3>
+<ul>
+<li>Make sure no other NVDA dialog is open</li>
+<li>Try restarting NVDA</li>
+<li>Check NVDA's log for errors</li>
+</ul>
+<h2>Supported Applications</h2>
+<p><code>NVDA+E</code> works in most Windows applications, including:</p>
+<ul>
+<li>Microsoft Office (Word, Outlook, Excel)</li>
+<li>Web browsers (Chrome, Firefox, Edge)</li>
+<li>Text editors (Notepad, Notepad++, VS Code)</li>
+<li>Email clients</li>
+<li>Social media applications</li>
+<li>Chat applications</li>
+</ul>
+<h2>Privacy &amp; Data</h2>
+<ul>
+<li>All shortcuts are stored on your computer</li>
+<li>No data is sent to external servers</li>
+<li>Shortcuts file: <code>keyboardShortcutsPro.json</code> in your NVDA settings folder (<code>%APPDATA%\nvda</code> for installed copies, <code>userConfig</code> for portable copies)</li>
+<li>The add-on does nothing on secure screens, such as the Windows sign-in screen and UAC prompts</li>
+</ul>
+<h2>Contributing</h2>
+<p>Found a bug or have a suggestion? Please visit:<br>
+<a href="https://github.com/Mohammedkhaled96/keyboard_shortcut_autocomplete_pro" target="_blank">https://github.com/Mohammedkhaled96/keyboard_shortcut_autocomplete_pro</a></p>
+<h2>Changelog</h2>
+<h3>Version 1.1.4 (2026)</h3>
+<ul>
+<li>Compatible with NVDA 2026.1 and later; last tested NVDA version is now 2026.3.3. NVDA 2026.1 changed its add-on API, so older builds of this add-on are disabled there</li>
+<li>Fixed "Failed to expand shortcut" when the clipboard holds no text (Windows error 1168). Thanks to the user who reported this and sent a fix</li>
+<li>Fixed expansion in browser edit boxes: the whole shortcut is now selected with NVDA's text functions and checked before it is replaced, so expanding right after typing works and no characters are left behind when the cursor is inside the shortcut</li>
+<li>Controls that do not report text around the cursor, or cannot select text, still use the previous Backspace method when it is safe</li>
+<li>Undo now checks that the last expansion is right before the cursor, then selects and replaces it the same way as expansion</li>
+<li>Shortcuts that contain spaces now expand, such as the default "السلام عليكم" and "اللهم صل", with the cursor in any of their words</li>
+<li>The previous clipboard text is put back only after the paste has finished, and not at all if you copied something else in the meantime</li>
+<li>The shortcuts manager has a single Close button, because changes are saved immediately</li>
+<li>A shortcuts file that cannot be read is kept as keyboardShortcutsPro.json.bak instead of being overwritten</li>
+<li>Importing shortcuts keeps the manager's search filter</li>
+<li>In the shortcuts manager, the on/off button now uses Alt+B. It used to share Alt+D with Delete and Alt+E with Edit, so those keys did not press the button</li>
+<li>Fixed expansion while the keyboard is set to Arabic, or to another language without Latin letters: the shortcut was selected but not replaced</li>
+<li>Closing the shortcuts list or the shortcuts manager now takes you back to the window you were in. Before, focus could land on the Windows desktop, and the shortcut you chose in the list was not spoken</li>
+<li>Live hints are no longer spoken in NVDA's own windows, such as the Add Shortcut and Edit Shortcut dialogs, where they were misleading</li>
+<li>Editing a shortcut always shows its full text. Long texts were sometimes cut short before</li>
+<li>Spaces and line breaks at the start or end of a shortcut's text are kept</li>
+<li>If you add a shortcut that already exists, the dialog stays open with what you typed</li>
+<li>After you add, edit or delete a shortcut, the manager's list stays at that shortcut instead of jumping to the top</li>
+<li>The manager's status changes at once when you press NVDA+Alt+Shift+K while it is open</li>
+<li>Expanding and undoing are faster. NVDA no longer pauses for a fixed time, and waits only when a program, such as a browser, takes a moment to select the text</li>
+<li>Fixed an error written to NVDA's log when Windows shows a secure screen, such as a UAC prompt</li>
+<li>For developers: the code is split into smaller files, automatic tests and checks run on every change, the version is kept only in manifest.ini, and the help page is built from readme.md</li>
+<li>The add-on is disabled on secure screens (Windows sign-in and UAC)</li>
+<li>If version 1.1.1, which was published under a misspelled add-on name, is still installed, you are offered to remove it. It uses the same keys and kept newer versions from loading</li>
+<li>Shortcuts are saved in the settings folder of the NVDA copy in use, so portable copies keep their own shortcuts; existing shortcuts are copied over automatically</li>
+<li>Commands now have their own "Keyboard Shortcut Autocomplete Pro" category in NVDA's Input Gestures dialog</li>
+<li>Updated for current NVDA: new message dialogs on NVDA 2025.1 and later, no deprecated dialog functions, and safer saving of the shortcuts file</li>
+</ul>
+<h3>Version 1.1.3 (2026)</h3>
+<ul>
+<li>More reliable word detection in complex UIs: falls back to the focused control's value when caret text is unavailable (<a href="https://github.com/Mohammedkhaled96/keyboard_shortcut_autocomplete_pro/pull/1" target="_blank">#1</a>, thanks @Umit-Ulusoy)</li>
+<li>Simplified expansion path that always uses the robust clipboard-based strategy</li>
+<li>New Turkish default shortcuts (<code>sa</code>, <code>as</code>, <code>kg</code>, <code>hg</code>, <code>hb</code>, <code>ao</code>, <code>kib</code>, <code>tşk</code>)</li>
+<li>Quieter logging when word detection fails</li>
+<li>Packaged builds are now published on GitHub Releases</li>
+</ul>
+<h3>Version 1.1.1 (2025)</h3>
+<ul>
+<li>Complete rewrite with professional interface</li>
+<li>Added search functionality in manager</li>
+<li>Import/Export capabilities</li>
+<li>Live expansion hints</li>
+<li>Undo functionality</li>
+<li>Thread-safe operations</li>
+<li>Enhanced error handling</li>
+<li>Improved text expansion reliability</li>
+</ul>
+<h3>Version 1.0.0 (2024)</h3>
+<ul>
+<li>Initial release</li>
+<li>Basic text expansion</li>
+<li>Simple shortcuts manager</li>
+</ul>
+<h2>Acknowledgments</h2>
+<p>Special thanks to the NVDA community for their continuous support and feedback.</p>
+<h2>License</h2>
+<p>This addon is licensed under GNU General Public License v2.<br>
+For full license text, visit: <a href="https://www.gnu.org/licenses/gpl-2.0.html" target="_blank">https://www.gnu.org/licenses/gpl-2.0.html</a></p>
+<div class="footer">
+<p>For support, feature requests, or bug reports, please contact:<br>
+<a href="mailto:mohammed.khaled.mahmoud1996@gmail.com">mohammed.khaled.mahmoud1996@gmail.com</a></p></div>
+</div>
 </body>
 </html>

@@ -1,0 +1,4 @@
+# Tools for checking and building the add-on. The add-on itself needs only NVDA.
+flake8==7.5.0
+markdown==3.11.4
+vermin==1.9.3
